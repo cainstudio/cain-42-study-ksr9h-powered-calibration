@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9h-powered-calibration-2026-12-01",
+  "seal": "OMEGA-000001612",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T22:16:39Z",
+  "sealed_merkle_root": "c38627dd33dff3a1ec534d32032d31da6b9cb085428b98259f349ce64453e816",
+  "root_matches": true,
+  "study_verdict": "CALIBRATION_CLOSES_GAP_POWERED"
+ }
+]

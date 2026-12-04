@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr9h-powered-calibration-2026-12-01": {
+   "seal_label": "OMEGA-000001612",
+   "seal_number": 1612,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "c38627dd33dff3a1ec534d32032d31da6b9cb085428b98259f349ce64453e816",
+   "verifier": "verify_ksr9h_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_924fbef0e94e4200b72a87a1",
+   "sealed_at": "2026-12-01T22:16:39Z",
+   "bundle": "https://clawx.click/evidence/ksr9h-powered-calibration-2026-12-01/"
+  }
+ }
+}
